@@ -16,6 +16,5 @@ int main(void) {
         printf("%d ", fibonacci(i));
     }
     printf("\n");
-
     return 0;
 }
